@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galaxy Zodiac — Cek Zodiak</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="card">
+    <header class="top">
+      <h1>Galaxy Zodiac</h1>
+      <p class="tag">Cari tahu zodiakmu — dan dapatkan sedikit ramalan singkat ✨</p>
+    </header>
+
+    <div class="input-row">
+      <input id="date" type="date" aria-label="Tanggal lahir" />
+      <button id="check">Cek Zodiak</button>
+    </div>
+
+    <section id="result" class="hidden result-card" aria-live="polite">
+      <div class="sign-wrap">
+        <div id="signglow" class="signglow"></div>
+        <h2 id="sign" class="sign"></h2>
+        <p id="desc" class="desc"></p>
+      </div>
+      <div class="meta">
+        <button id="share" class="ghost">Salin hasil</button>
+        <button id="switch" class="ghost">Ganti ke versi static</button>
+      </div>
+    </section>
+
+    <footer class="small">Dibuat dengan ✨ oleh kamu. Versi Static — Galaxy Gradient.</footer>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
